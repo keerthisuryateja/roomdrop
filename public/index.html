@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Roomdrop</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body style="--accent: #155db1">
+    <main>
+      <header><strong>Roomdrop</strong><small>LOCAL NETWORK</small></header>
+      <div id="home">
+        <aside>
+          <small>ONE HOUR · 50 MB PER FILE</small>
+          <h1>Share across devices.</h1>
+          <p>Start a room and send its code to someone on your Wi-Fi.</p>
+          <button id="create">Create room</button>
+        </aside>
+        <section>
+          <form id="join">
+            <label for="code">Join a room</label
+            ><input
+              id="code"
+              required
+              pattern="[a-fA-F0-9]{12}"
+              placeholder="12-character room code"
+            /><button>Join as receiver</button>
+          </form>
+        </section>
+      </div>
+      <div id="room" hidden>
+        <nav>
+          <code id="key"></code><button id="leave" class="light">Leave</button>
+        </nav>
+        <p id="expiry"></p>
+        <section id="owner" hidden>
+          <form id="upload">
+            <input type="file" name="file" required /><button>
+              Upload file
+            </button>
+          </form>
+        </section>
+        <div id="files"></div>
+      </div>
+      <p id="status" role="alert"></p>
+    </main>
+    <script src="/room.js"></script>
+  </body>
+</html>

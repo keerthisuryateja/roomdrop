@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f6f6f1;
+  color: #192c32;
+  font: 16px/1.55 system-ui;
+}
+main {
+  max-width: 1110px;
+  margin: auto;
+  padding: 4vw;
+}
+header,
+nav,
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header {
+  padding: 14px 0;
+  border-bottom: 1px solid #c7d2cd;
+  margin-bottom: 35px;
+}
+strong {
+  font-size: 21px;
+  letter-spacing: -0.7px;
+}
+strong:before {
+  content: "◩";
+  color: var(--accent);
+  margin-right: 9px;
+}
+h1 {
+  font-size: clamp(34px, 5vw, 58px);
+  letter-spacing: -0.055em;
+  line-height: 1.05;
+  margin: 0.4em 0;
+}
+h2,
+h3 {
+  line-height: 1.2;
+  margin: 10px 0 16px;
+  letter-spacing: -0.03em;
+}
+small,
+label {
+  font-weight: 650;
+  color: #52666c;
+}
+section,
+article,
+aside {
+  padding: 22px;
+  border-radius: 18px;
+  background: white;
+  border: 1px solid #dde3de;
+  margin: 16px 0;
+  overflow-wrap: anywhere;
+}
+aside {
+  background: #182f39;
+  color: white;
+  padding: 32px;
+}
+aside small {
+  color: #c2dad4;
+}
+input,
+textarea,
+select,
+button,
+a {
+  font: inherit;
+  border: 1px solid #ced7d4;
+  border-radius: 10px;
+  padding: 10px 14px;
+  max-width: 100%;
+  min-width: 0;
+}
+input,
+textarea,
+select {
+  width: 100%;
+  background: white;
+  color: #182f39;
+}
+button,
+a {
+  background: var(--accent);
+  color: white;
+  border: 0;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+button:hover,
+a:hover {
+  filter: brightness(0.85);
+}
+button.light {
+  background: #e4eeeb;
+  color: #173740;
+}
+form {
+  display: grid;
+  gap: 12px;
+}
+summary {
+  font-weight: 650;
+  cursor: pointer;
+  margin: 12px 0;
+}
+p {
+  white-space: pre-wrap;
+}
+progress {
+  width: 100%;
+  accent-color: var(--accent);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 275px), 1fr));
+  gap: 16px;
+}
+.error {
+  color: #ad3434;
+}
+code {
+  font-size: 1.35em;
+  letter-spacing: 0.08em;
+}
+article {
+  box-shadow: 0 4px 14px #16344709;
+}
+button:disabled {
+  opacity: 0.5;
+}
+textarea {
+  min-height: 110px;
+}
